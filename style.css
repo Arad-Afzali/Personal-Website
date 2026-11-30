@@ -1068,13 +1068,24 @@ main .MainContainer .Cols .ColRight2 .ColText .SocialContainer a img {
   transform: scale(1.05);
 }
 
+.LanguageToggle .toggle-container a:not(.active) {
+  opacity: 0.45;
+  filter: grayscale(70%);
+}
+
+.LanguageToggle .toggle-container a:not(.active):hover {
+  opacity: 1;
+  filter: none;
+}
+
 .LanguageToggle .toggle-container a.active {
+  padding: 3px;
   background: rgba(255, 255, 255, 0.25);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border-radius: 17px;
-  border: 1px solid rgba(255, 255, 255, 0.5);
-  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.35);
 }
 
 /* Download Resume Button */
