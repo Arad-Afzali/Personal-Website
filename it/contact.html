@@ -27,7 +27,6 @@
     
     <!-- Preload critical resources -->
     <link rel="preload" href="../style.min.css" as="style" />
-    <link rel="preload" href="../components.js" as="script" />
     <link rel="preload" href="../activePage.js" as="script" />
     
     <link rel="stylesheet" href="../style.min.css" />
@@ -41,22 +40,26 @@
     />
     <title>Arad Afzali - Contatti</title>
     <link rel="icon" href="../pictures/logo.png">
+    <link rel="canonical" href="https://aradafzali.com/it/contact.html" />
+    <link rel="alternate" hreflang="en" href="https://aradafzali.com/contact.html" />
+    <link rel="alternate" hreflang="it" href="https://aradafzali.com/it/contact.html" />
+    <link rel="alternate" hreflang="x-default" href="https://aradafzali.com/contact.html" />
   </head>
   <body>
-    <div class="LanguageToggle">
+    <div class="LanguageToggle" role="complementary" aria-label="Language selection">
       <div class="toggle-container">
         <a href="../contact.html"><img src="../pictures/flag-uk.svg" alt="English"></a>
-        <a href="contact.html" class="active"><img src="../pictures/flag-italy.svg" alt="Italian"></a>
+        <a href="contact.html" class="active" aria-current="page"><img src="../pictures/flag-italy.svg" alt="Italian"></a>
       </div>
     </div>
-    <header>
+    <header role="banner">
       <div class="HeaderContainer">
-        <nav>
+        <nav role="navigation" aria-label="Main navigation">
           <ul>
             <li>
               <a href="index.html"><span>Home</span></a>
             </li>
-            <li >
+            <li>
               <a href="aboutme.html"><span>Chi sono</span></a>
             </li>
             <li>
@@ -66,7 +69,7 @@
               <a href="projects.html"><span>Progetti</span></a>
             </li>
             <li>
-              <a href="contact.html"><span>Contatta</span></a>
+              <a href="contact.html" class="active" aria-current="page"><span>Contatta</span></a>
             </li>
           </ul>
         </nav>
@@ -104,7 +107,6 @@
         </div>
       </div>
     </main>
-    <script src="../components.js"></script>
     <script src="../activePage.js" defer></script>
   </body>
 </html>

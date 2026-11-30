@@ -33,7 +33,6 @@
     <!-- Preload critical resources -->
     <link rel="preload" href="style.min.css" as="style" />
     <link rel="preload" href="./pictures/profilephoto.jpg" as="image" />
-    <link rel="preload" href="components.js" as="script" />
     <link rel="preload" href="activePage.js" as="script" />
     
     <link rel="stylesheet" href="style.min.css" />
@@ -75,16 +74,41 @@
     <link rel="icon" href="./pictures/logo.png">
     <link rel="apple-touch-icon" href="./pictures/logo.png">
     <link rel="manifest" href="./manifest.json">
+    <link rel="canonical" href="https://aradafzali.com/" />
+    <link rel="alternate" hreflang="en" href="https://aradafzali.com/" />
+    <link rel="alternate" hreflang="it" href="https://aradafzali.com/it/" />
+    <link rel="alternate" hreflang="x-default" href="https://aradafzali.com/" />
   </head>
   <body>
-    <noscript>
-      <style>
-        .noscript-warning{position:fixed;top:0;left:0;right:0;background:#ff9800;color:#000;padding:10px;text-align:center;z-index:10000;font-family:sans-serif;}
-      </style>
-      <div class="noscript-warning">JavaScript is required for navigation. Please enable JavaScript for the best experience.</div>
-    </noscript>
-    <div id="language-toggle"></div>
-    <div id="navigation"></div>
+    <div class="LanguageToggle" role="complementary" aria-label="Language selection">
+      <div class="toggle-container">
+        <a href="index.html" class="active" aria-current="page"><img src="pictures/flag-uk.svg" alt="English"></a>
+        <a href="it/index.html"><img src="pictures/flag-italy.svg" alt="Italian"></a>
+      </div>
+    </div>
+    <header role="banner">
+      <div class="HeaderContainer">
+        <nav role="navigation" aria-label="Main navigation">
+          <ul>
+            <li>
+              <a href="index.html" class="active" aria-current="page"><span>Home</span></a>
+            </li>
+            <li>
+              <a href="aboutme.html"><span>About</span></a>
+            </li>
+            <li>
+              <a href="skills.html"><span>Skills</span></a>
+            </li>
+            <li>
+              <a href="projects.html"><span>Projects</span></a>
+            </li>
+            <li>
+              <a href="contact.html"><span>Contact</span></a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
     <main id="main-content" role="main">
       <div class="MainContainer">
         <div class="ProfilePhoto">
@@ -100,7 +124,6 @@
         </div>
       </div>
     </main>
-    <script src="components.js"></script>
     <script src="activePage.js" defer></script>
   </body>
 </html>

@@ -1,14 +1,3 @@
-document.addEventListener('DOMContentLoaded', () => {
-  const activePage = window.location.pathname;
-  const navLinks = document.querySelectorAll('nav a');
-  
-  navLinks.forEach((link) => {
-    if (link.href.includes(activePage)) {
-      link.classList.add('active');
-    }
-  });
-});
-
 // Scroll boxes (skills, projects): show a hint while there is more to read,
 // and drop the bottom fade once the end is reached.
 document.addEventListener('DOMContentLoaded', () => {

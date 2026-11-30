@@ -1,0 +1,4 @@
+Contact: mailto:me@aradafzali.com
+Expires: 2027-11-30T00:00:00.000Z
+Preferred-Languages: en, it
+Canonical: https://aradafzali.com/.well-known/security.txt

@@ -17,6 +17,8 @@ Here are the screenshots of each page in desktop mode and in mobile view.
 
 ![Skills](screenshots/desktop_skills.png)
 
+![Projects](screenshots/desktop_projects.png)
+
 ![Contact](screenshots/desktop_contact.png)
 
 
