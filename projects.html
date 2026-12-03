@@ -96,6 +96,12 @@
 
               <div class="ScrollArea">
                 <div class="ProjectEntry">
+                  <h3 class="ProjectEntryTitle">Prompt-Injection-Resistant Review Triage Agent</h3>
+                  <p>
+                    Built an LLM agent (Qwen3 8B, run locally) that reads product reviews and opens a refund case, sends safety issues to the product team or dismisses them, and is hard to talk into the wrong action. Layered defences, a fine-tuned Prompt Guard classifier, a hardcoded gate and safety rules, were attacked with 200+ prompt injections; the guard alone holds 89% of 1,338 public attacks, and every result is measured per class against a hand-labelled set. <a href="https://github.com/Arad-Afzali/review-triage-agent" target="_blank" rel="noopener">Code on GitHub</a>.
+                  </p>
+                </div>
+                <div class="ProjectEntry">
                   <h3 class="ProjectEntryTitle">Secure Full-Stack Ordering Platform</h3>
                   <p>
                     Built a single-page ordering application with React and a 12-endpoint Express REST API. Implemented session-based authentication with optional TOTP two-factor login, scrypt password hashing, parameterized SQL queries, and IDOR prevention through ownership checks, with every business rule validated server-side.

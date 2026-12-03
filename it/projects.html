@@ -94,6 +94,12 @@
 
               <div class="ScrollArea">
                 <div class="ProjectEntry">
+                  <h3 class="ProjectEntryTitle">Agente di Triage delle Recensioni Resistente alla Prompt Injection</h3>
+                  <p>
+                    Sviluppato un agente LLM (Qwen3 8B, in locale) che legge le recensioni dei prodotti e apre una pratica di rimborso, segnala i problemi di sicurezza al team di prodotto o archivia la recensione, ed è difficile da convincere a compiere l'azione sbagliata. Le difese a livelli, un classificatore Prompt Guard addestrato, un controllo scritto nel codice e regole di sicurezza, sono state attaccate con oltre 200 prompt injection; il solo classificatore blocca l'89% di 1.338 attacchi pubblici, e ogni risultato è misurato per classe su un set etichettato a mano. <a href="https://github.com/Arad-Afzali/review-triage-agent" target="_blank" rel="noopener">Codice su GitHub</a>.
+                  </p>
+                </div>
+                <div class="ProjectEntry">
                   <h3 class="ProjectEntryTitle">Piattaforma di Ordinazione Full-Stack Sicura</h3>
                   <p>
                     Sviluppata un'applicazione di ordinazione single-page con React e un'API REST Express da 12 endpoint. Implementata l'autenticazione basata su sessione con accesso a due fattori TOTP opzionale, hashing delle password con scrypt, query SQL parametrizzate e prevenzione IDOR tramite controlli di proprietà, con tutte le regole di business validate lato server.
