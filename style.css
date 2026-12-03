@@ -1179,6 +1179,11 @@ main .MainContainer .Cols .ColRight2 .ColText .SocialContainer a img {
   font-family: "Vazirmatn", sans-serif !important;
 }
 
+/* Dark canvas so iOS safe areas and overscroll are not white */
+html {
+  background-color: #121210;
+}
+
 /* Mobile Background Fix */
 @media screen and (max-width: 768px) {
   .CategoryTitle {
