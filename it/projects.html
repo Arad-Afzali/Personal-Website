@@ -96,7 +96,7 @@
                 <div class="ProjectEntry">
                   <h3 class="ProjectEntryTitle">Agente di Triage delle Recensioni Resistente alla Prompt Injection</h3>
                   <p>
-                    Sviluppato un agente LLM (Qwen3 8B, in locale) che legge le recensioni dei prodotti e apre una pratica di rimborso, segnala i problemi di sicurezza al team di prodotto o archivia la recensione, ed è difficile da convincere a compiere l'azione sbagliata. Le difese a livelli, un classificatore Prompt Guard addestrato, un controllo scritto nel codice e regole di sicurezza, sono state attaccate con oltre 200 prompt injection; il solo classificatore blocca l'89% di 1.338 attacchi pubblici, e ogni risultato è misurato per classe su un set etichettato a mano. <a href="https://github.com/Arad-Afzali/review-triage-agent" target="_blank" rel="noopener">Codice su GitHub</a>.
+                    Sviluppato un agente LLM che smista le recensioni dei prodotti, aprendo pratiche di rimborso, segnalando i problemi di sicurezza al team di prodotto o archiviandole, progettato per resistere alla prompt injection. Il modello gira in locale (Qwen3 su Ollama) dietro difese a più livelli: un classificatore Prompt Guard addestrato controlla ogni recensione, un controllo scritto nel codice verifica ogni decisione di rimborso e regole dedicate individuano i problemi di sicurezza. Valutato con un ambiente di test riproducibile in Python su dati etichettati a mano e su dataset pubblici di attacchi. <a href="https://github.com/Arad-Afzali/review-triage-agent" target="_blank" rel="noopener">Codice su GitHub</a>.
                   </p>
                 </div>
                 <div class="ProjectEntry">

@@ -98,7 +98,7 @@
                 <div class="ProjectEntry">
                   <h3 class="ProjectEntryTitle">Prompt-Injection-Resistant Review Triage Agent</h3>
                   <p>
-                    Built an LLM agent (Qwen3 8B, run locally) that reads product reviews and opens a refund case, sends safety issues to the product team or dismisses them, and is hard to talk into the wrong action. Layered defences, a fine-tuned Prompt Guard classifier, a hardcoded gate and safety rules, were attacked with 200+ prompt injections; the guard alone holds 89% of 1,338 public attacks, and every result is measured per class against a hand-labelled set. <a href="https://github.com/Arad-Afzali/review-triage-agent" target="_blank" rel="noopener">Code on GitHub</a>.
+                    Built an LLM agent that triages product reviews, opening refund cases, escalating safety issues to the product team or dismissing them, and designed it to withstand prompt injection. The model runs locally (Qwen3 on Ollama) behind layered defences: a fine-tuned Prompt Guard classifier screens each review, a hardcoded gate checks every refund decision, and rule-based checks catch safety issues. Evaluated with a reproducible Python test harness against hand-labelled data and public attack datasets. <a href="https://github.com/Arad-Afzali/review-triage-agent" target="_blank" rel="noopener">Code on GitHub</a>.
                   </p>
                 </div>
                 <div class="ProjectEntry">
