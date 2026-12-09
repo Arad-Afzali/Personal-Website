@@ -71,7 +71,7 @@
               <a href="projects.html" class="active" aria-current="page"><span>Progetti</span></a>
             </li>
             <li>
-              <a href="contact.html"><span>Contatta</span></a>
+              <a href="contact.html"><span>Contatti</span></a>
             </li>
           </ul>
         </nav>
@@ -89,55 +89,55 @@
           <div class="ColRight ColRight--projects">
             <div class="ColText">
               <p class="ProjectsIntro">
-                Ecco alcuni dei miei progetti in evidenza. Tutto il mio lavoro è disponibile su GitHub — trovi il link nella pagina dei Contatti.
+                Ecco una selezione dei miei progetti. Tutto il mio lavoro è su GitHub: trovi il link nella pagina Contatti.
               </p>
 
               <div class="ScrollArea">
                 <div class="ProjectEntry">
-                  <h3 class="ProjectEntryTitle">Agente di Triage delle Recensioni Resistente alla Prompt Injection</h3>
+                  <h3 class="ProjectEntryTitle">Agente di triage delle recensioni resistente alla prompt injection</h3>
                   <p>
-                    Sviluppato un agente LLM che smista le recensioni dei prodotti, aprendo pratiche di rimborso, segnalando i problemi di sicurezza al team di prodotto o archiviandole, progettato per resistere alla prompt injection. Il modello gira in locale (Qwen3 su Ollama) dietro difese a più livelli: un classificatore Prompt Guard addestrato controlla ogni recensione, un controllo scritto nel codice verifica ogni decisione di rimborso e regole dedicate individuano i problemi di sicurezza. Valutato con un ambiente di test riproducibile in Python su dati etichettati a mano e su dataset pubblici di attacchi. <a href="https://github.com/Arad-Afzali/review-triage-agent" target="_blank" rel="noopener">Codice su GitHub</a>.
+                    Ho sviluppato un agente LLM, progettato per resistere alla prompt injection, che smista le recensioni dei prodotti: apre pratiche di rimborso, segnala i problemi di sicurezza al team di prodotto oppure le archivia. Il modello gira in locale (Qwen3 su Ollama) dietro difese a più livelli: un classificatore Prompt Guard addestrato controlla ogni recensione, un controllo deterministico nel codice verifica ogni decisione di rimborso e regole dedicate individuano i problemi di sicurezza. L'ho valutato con una suite di test riproducibile in Python su dati etichettati a mano e su dataset pubblici di attacchi. <a href="https://github.com/Arad-Afzali/review-triage-agent" target="_blank" rel="noopener">Codice su GitHub</a>.
                   </p>
                 </div>
                 <div class="ProjectEntry">
-                  <h3 class="ProjectEntryTitle">Piattaforma di Ordinazione Full-Stack Sicura</h3>
+                  <h3 class="ProjectEntryTitle">Piattaforma di ordinazione full-stack sicura</h3>
                   <p>
-                    Sviluppata un'applicazione di ordinazione single-page con React e un'API REST Express da 12 endpoint. Implementata l'autenticazione basata su sessione con accesso a due fattori TOTP opzionale, hashing delle password con scrypt, query SQL parametrizzate e prevenzione IDOR tramite controlli di proprietà, con tutte le regole di business validate lato server. <a href="https://github.com/Arad-Afzali/secure-ordering-platform" target="_blank" rel="noopener">Codice su GitHub</a>.
+                    Ho sviluppato un'applicazione di ordinazione single-page con React e un'API REST Express da 12 endpoint. Ho implementato l'autenticazione basata su sessione con accesso a due fattori TOTP opzionale, hashing delle password con scrypt, query SQL parametrizzate e prevenzione IDOR tramite controlli di proprietà, con tutte le regole di business validate lato server. <a href="https://github.com/Arad-Afzali/secure-ordering-platform" target="_blank" rel="noopener">Codice su GitHub</a>.
                   </p>
                 </div>
 
                 <div class="ProjectEntry">
-                  <h3 class="ProjectEntryTitle">Rilevamento e Caratterizzazione di Attacchi DDoS</h3>
+                  <h3 class="ProjectEntryTitle">Rilevamento e caratterizzazione di attacchi DDoS</h3>
                   <p>
-                    Sviluppata una pipeline di machine learning per rilevare e caratterizzare attacchi DDoS, combinando modelli supervisionati (XGBoost, LightGBM) e clustering non supervisionato (K-Means, DBSCAN) su dati CICFlowMeter, con SHAP e PCA per spiegare quali caratteristiche del traffico rivelano un attacco. <a href="https://github.com/Arad-Afzali/DDoS-attacks-detection" target="_blank" rel="noopener">Codice su GitHub</a>.
+                    Ho sviluppato una pipeline di machine learning per rilevare e caratterizzare attacchi DDoS, combinando modelli supervisionati (XGBoost, LightGBM) e clustering non supervisionato (K-Means, DBSCAN) su dati CICFlowMeter, con SHAP e PCA per spiegare quali caratteristiche del traffico rivelano un attacco. <a href="https://github.com/Arad-Afzali/DDoS-attacks-detection" target="_blank" rel="noopener">Codice su GitHub</a>.
                   </p>
                 </div>
 
                 <div class="ProjectEntry">
                   <h3 class="ProjectEntryTitle">FreeRTOS Timeline Scheduler</h3>
                   <p>
-                    Esteso il kernel FreeRTOS con uno scheduler ciclico personalizzato per architetture ARM Cortex-M3. Sviluppato un rigido gestore del ciclo di vita e un sistema di tracciamento ottimizzato per garantire l'esecuzione deterministica di task hard e soft real-time, validato tramite QEMU. <a href="https://github.com/Arad-Afzali/freertos-timeline-scheduler" target="_blank" rel="noopener">Codice su GitHub</a>.
+                    Ho esteso il kernel FreeRTOS con uno scheduler ciclico personalizzato per architetture ARM Cortex-M3. Ho sviluppato un gestore rigoroso del ciclo di vita e un sistema di tracciamento ottimizzato per garantire l'esecuzione deterministica di task hard e soft real-time, validato tramite QEMU. <a href="https://github.com/Arad-Afzali/freertos-timeline-scheduler" target="_blank" rel="noopener">Codice su GitHub</a>.
                   </p>
                 </div>
 
                 <div class="ProjectEntry">
-                  <h3 class="ProjectEntryTitle">Applicazione di Messaggistica Sicura</h3>
+                  <h3 class="ProjectEntryTitle">Applicazione di messaggistica sicura</h3>
                   <p>
-                    Sviluppata un'applicazione di chat con crittografia end-to-end basata su scambio di chiavi X25519 e AES-256-GCM su TLS, con chiavi firmate Ed25519 e un codice di sicurezza che rivela attacchi man-in-the-middle. Realizzata un'interfaccia PyQt5 per la verifica delle chiavi e la messaggistica privata in tempo reale. Codice su GitHub: <a href="https://github.com/Arad-Afzali/secure-messaging-client-side" target="_blank" rel="noopener">client</a> e <a href="https://github.com/Arad-Afzali/secure-messaging-server-side" target="_blank" rel="noopener">server</a>.
+                    Ho sviluppato un'applicazione di chat con crittografia end-to-end basata su scambio di chiavi X25519 e AES-256-GCM su TLS, con chiavi firmate Ed25519 e un codice di sicurezza che rivela attacchi man-in-the-middle. Ho realizzato un'interfaccia PyQt5 per la verifica delle chiavi e la messaggistica privata in tempo reale. Codice su GitHub: <a href="https://github.com/Arad-Afzali/secure-messaging-client-side" target="_blank" rel="noopener">client</a> e <a href="https://github.com/Arad-Afzali/secure-messaging-server-side" target="_blank" rel="noopener">server</a>.
                   </p>
                 </div>
 
                 <div class="ProjectEntry">
                   <h3 class="ProjectEntryTitle">Cloud Storage Self-Hosted</h3>
                   <p>
-                    Progettata una soluzione di archiviazione cloud indipendente e sicura, orientata alla privacy dei dati. Implementata la sincronizzazione end-to-end dei file, un'autenticazione utente robusta e crittografia personalizzata, pensata per un'installazione flessibile su hardware personale. <a href="https://github.com/Arad-Afzali/Self-Hosted-Cloud-Storage" target="_blank" rel="noopener">Codice su GitHub</a>.
+                    Ho progettato una soluzione di archiviazione cloud indipendente e sicura, orientata alla privacy dei dati. Ho implementato la sincronizzazione end-to-end dei file, un'autenticazione utente robusta e una crittografia personalizzata. Il sistema è pensato per un'installazione flessibile su hardware personale. <a href="https://github.com/Arad-Afzali/Self-Hosted-Cloud-Storage" target="_blank" rel="noopener">Codice su GitHub</a>.
                   </p>
                 </div>
 
                 <div class="ProjectEntry">
-                  <h3 class="ProjectEntryTitle">Portale Bancario Online</h3>
+                  <h3 class="ProjectEntryTitle">Portale bancario online</h3>
                   <p>
-                    Sviluppata l'architettura front-end per una piattaforma bancaria responsive all'interno di un team Scrum agile. Consegnati portali di accesso sicuri e dashboard finanziarie interattive, rispettando le specifiche del cliente e le scadenze stabilite. <a href="https://github.com/Arad-Afzali/Nura-Bank" target="_blank" rel="noopener">Codice su GitHub</a>.
+                    Ho sviluppato l'architettura front-end per una piattaforma bancaria responsive all'interno di un team Scrum agile. Ho realizzato portali di accesso sicuri e dashboard finanziarie interattive, rispettando le specifiche del cliente e le scadenze stabilite. <a href="https://github.com/Arad-Afzali/Nura-Bank" target="_blank" rel="noopener">Codice su GitHub</a>.
                   </p>
                 </div>
               </div>
