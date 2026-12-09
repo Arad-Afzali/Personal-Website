@@ -240,7 +240,7 @@ nav a:focus-visible {
     opacity: 1;
   }
 }
-body {
+html {
   background-image: url("pictures/background2.jpeg");
   background-repeat: no-repeat;
   background-size: cover;
@@ -1179,11 +1179,6 @@ main .MainContainer .Cols .ColRight2 .ColText .SocialContainer a img {
   font-family: "Vazirmatn", sans-serif !important;
 }
 
-/* Dark canvas so iOS safe areas and overscroll are not white */
-html {
-  background-color: #121210;
-}
-
 /* Mobile Background Fix */
 @media screen and (max-width: 768px) {
   .CategoryTitle {
@@ -1192,6 +1187,12 @@ html {
   body {
     background-image: none !important;
     background-color: transparent !important;
+  }
+
+  /* Dark canvas so iOS safe areas and overscroll are not white */
+  html {
+    background-image: none;
+    background-color: #121210;
   }
   
   body::before {
